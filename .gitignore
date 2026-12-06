@@ -7,4 +7,7 @@ docs/
 # Python & OS
 __pycache__/
 *.pyc
+.venv/
+*.log
+.pytest_cache/
 Thumbs.db
