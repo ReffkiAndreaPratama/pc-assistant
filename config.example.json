@@ -1,0 +1,15 @@
+{
+  "token": "ISI_TOKEN_DARI_BOTFATHER",
+  "allowed_chat_ids": [],
+  "ollama_url": "http://127.0.0.1:11434",
+  "model": "",
+  "docs_folder": "docs",
+  "index_file": "assistant_index.json",
+  "screenshot_dir": "",
+  "lights": {
+    "kamar": {
+      "on": "http://192.168.1.10/cm?cmnd=Power%20ON",
+      "off": "http://192.168.1.10/cm?cmnd=Power%20OFF"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Rahasia & data lokal
+config.json
+assistant_index.json
+screenshots/
+docs/
+
+# Python & OS
+__pycache__/
+*.pyc
+Thumbs.db
